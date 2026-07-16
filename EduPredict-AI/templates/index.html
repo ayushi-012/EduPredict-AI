@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EduPredict AI</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+<div class="circle c1"></div>
+
+<div class="circle c2"></div>
+
+<div class="circle c3"></div>
+
+</div>
+
+<header>
+
+<div class="logo-area">
+
+<h2>🎓 EduPredict AI</h2>
+
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#prediction">Prediction</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+
+Student Performance
+
+Prediction System
+
+</h1>
+
+<p>
+
+An Artificial Intelligence based web application that predicts whether a
+student is likely to Pass or Fail using a Decision Tree Machine Learning
+algorithm.
+
+</p>
+
+<div class="stats">
+
+<div>
+
+<h2>96%</h2>
+
+<span>Accuracy</span>
+
+</div>
+
+<div>
+
+<h2>AI</h2>
+
+<span>Decision Tree</span>
+
+</div>
+
+<div>
+
+<h2>Fast</h2>
+
+<span>Prediction</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-right" id="prediction">
+
+<div class="card">
+
+<div class="logo">
+
+🤖
+
+</div>
+
+<h2>
+
+Predict Student Result
+
+</h2>
+
+<form action="/predict" method="POST">
+
+<div class="input-group">
+
+<label>
+
+<i class="fa-solid fa-square-root-variable"></i>
+
+Math Marks
+
+</label>
+
+<input
+type="number"
+name="math"
+placeholder="Enter Maths Marks"
+min="0"
+max="100"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+<i class="fa-solid fa-flask"></i>
+
+Science Marks
+
+</label>
+
+<input
+type="number"
+name="science"
+placeholder="Enter Science Marks"
+min="0"
+max="100"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+<i class="fa-solid fa-book"></i>
+
+English Marks
+
+</label>
+
+<input
+type="number"
+name="english"
+placeholder="Enter English Marks"
+min="0"
+max="100"
+required>
+
+</div>
+
+<button type="submit">
+
+<i class="fa-solid fa-robot"></i>
+
+Analyze with AI
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about" id="about">
+
+    <h2>Why EduPredict AI?</h2>
+
+    <p>
+        EduPredict AI is a Machine Learning based web application that predicts
+        whether a student will Pass or Fail based on marks obtained in
+        Mathematics, Science and English.
+    </p>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>AI Prediction</h3>
+            <p>Uses Decision Tree Machine Learning algorithm.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-gauge-high"></i>
+            <h3>Fast Analysis</h3>
+            <p>Instant prediction within seconds.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-chart-column"></i>
+            <h3>Performance Report</h3>
+            <p>Shows confidence, rating and recommendation.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="about">
+
+    <h2>How It Works</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <h3>Step 1</h3>
+            <p>Enter Maths, Science and English marks.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Step 2</h3>
+            <p>Flask sends the data to the trained Decision Tree model.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Step 3</h3>
+            <p>The AI predicts PASS or FAIL and generates a report.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>EduPredict AI</h3>
+
+    <p>
+        AI Based Student Performance Prediction System
+    </p>
+
+    <p>
+        Developed by <strong>Vivek Sharma</strong><br>
+        B.Tech AI & DS | PIET Jaipur
+    </p>
+
+    <p style="margin-top:15px;">
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

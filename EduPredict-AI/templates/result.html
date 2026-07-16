@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result | EduPredict AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    <div class="circle c3"></div>
+
+</div>
+
+<div class="result-card">
+
+    <div class="logo">
+
+        {% if "PASS" in result %}
+            🎉
+        {% else %}
+            📚
+        {% endif %}
+
+    </div>
+
+    <h1 class="result-title">{{ result }}</h1>
+
+    <p style="text-align:center;">
+        AI Analysis Completed Successfully
+    </p>
+
+    <div class="result-grid">
+
+        <div class="result-box">
+            <h3>Average</h3>
+            <h2>{{ average }}</h2>
+        </div>
+
+        <div class="result-box">
+            <h3>Confidence</h3>
+            <h2>{{ confidence }}%</h2>
+        </div>
+
+        <div class="result-box">
+            <h3>Performance</h3>
+            <h2>{{ performance }}</h2>
+        </div>
+
+        <div class="result-box">
+            <h3>Rating</h3>
+            <h2>{{ rating }}</h2>
+        </div>
+
+    </div>
+
+    <div class="feature-card">
+
+        <h3>📘 Student Marks</h3>
+
+        <br>
+
+        <p>Math : <strong>{{ math }}</strong></p>
+
+        <p>Science : <strong>{{ science }}</strong></p>
+
+        <p>English : <strong>{{ english }}</strong></p>
+
+    </div>
+
+    <br>
+
+    <div class="feature-card">
+
+        <h3>💡 AI Recommendation</h3>
+
+        <br>
+
+        <p>{{ message }}</p>
+
+    </div>
+
+    <br>
+
+    <div class="feature-card">
+
+        <h3>🌳 Decision Tree Logic</h3>
+
+        <br>
+
+        <p>
+            The Decision Tree model analyzes the marks entered for
+            Mathematics, Science and English, compares them with
+            previously trained data, and predicts whether the student
+            is likely to PASS or FAIL.
+        </p>
+
+    </div>
+
+    <br>
+
+    <a href="/">
+
+        <button>
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Predict Again
+
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+
+</html>
